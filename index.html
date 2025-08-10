@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Indie+Flower" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Amatic+SC" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>HBD EVE</title>
+</head>
+
+<body>
+    <div class="card">
+        <div class="imgBox">
+            <div class="bark"></div>
+            <img src="eve.jpg">
+        </div>
+        <div class="details">
+            <h4 class="color1">WISH YOU ALL THE BEST!!</h4>
+            <h4 class="color2">(HAPPY BIRTHDAY)</h4>
+            <p>DEAR Eve,</p>
+            <p> Let's See...</p>
+            <p>Selamat di usia 17 nya Eve</p>
+            <p>Su tambah tua sa ooo..</p>
+            <p>Semoga lu pu impian bisa terwujud</p>
+            <p>Ingat, jg lupa Tete Manis e</p>
+            <p>Selamat berbahagia...</p>
+
+            <p>Jang lupa beta eee:)</p>
+            <p class="text-right">Congrats Repeat Year, Evelyn!</p>
+            <p class="text-right">Reyy</p>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+    <!-- Audio backsound -->
+    <audio id="backsound" src="august.mp3" preload="auto" style="display:none;"></audio>
+    <script>
+      // Autoplay backsound setelah interaksi user
+      let played = false;
+      function playBacksound() {
+        if (!played) {
+          document.getElementById('backsound').play();
+          played = true;
+        }
+      }
+      window.addEventListener('click', playBacksound);
+      window.addEventListener('touchstart', playBacksound);
+    </script>
+
+</body>
+</html>
